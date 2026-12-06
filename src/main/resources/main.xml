@@ -1,0 +1,98 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.ndagani.view.MainController"
+            prefWidth="1100"
+            prefHeight="700"
+            style="-fx-background-color: #F4F7FB;">
+
+    <top>
+        <VBox>
+            <MenuBar style="-fx-background-color: #163B65;">
+
+                <Menu text="Sales">
+                    <MenuItem fx:id="posMenu"
+                              text="Point of Sale"/>
+                </Menu>
+
+                <Menu text="Inventory">
+                    <MenuItem fx:id="stockMenu"
+                              text="View Stock"/>
+                </Menu>
+
+                <Menu text="Head Office">
+                    <MenuItem fx:id="syncMenu"
+                              text="Synchronise with Head Office"/>
+                </Menu>
+
+                <Menu text="Administration">
+                    <MenuItem fx:id="backOfficeMenu"
+                              text="Open Back Office"/>
+                </Menu>
+
+                <Menu text="Account">
+                    <MenuItem fx:id="logoutMenu"
+                              text="Logout"/>
+                </Menu>
+
+            </MenuBar>
+        </VBox>
+    </top>
+
+    <center>
+        <VBox alignment="CENTER"
+              spacing="20">
+
+            <padding>
+                <Insets top="40" right="40"
+                        bottom="40" left="40"/>
+            </padding>
+
+            <Label text="NDAGANI AGROVET"
+                   style="-fx-font-size: 32px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #163B65;"/>
+
+            <Label text="AGROVET MANAGEMENT SYSTEM"
+                   style="-fx-font-size: 16px;
+                          -fx-text-fill: #64748B;"/>
+
+            <Label fx:id="welcomeLabel"
+                   text="Welcome"
+                   style="-fx-font-size: 22px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #163B65;"/>
+
+            <Label fx:id="roleLabel"
+                   text="User Role"
+                   style="-fx-font-size: 15px;
+                          -fx-text-fill: #64748B;"/>
+
+            <Label text="Select an option from the menu to continue."
+                   style="-fx-font-size: 14px;
+                          -fx-text-fill: #64748B;"/>
+
+        </VBox>
+    </center>
+
+    <bottom>
+        <Label text="Ndagani Agrovet Management System"
+               maxWidth="Infinity"
+               alignment="CENTER"
+               padding="15"
+               style="-fx-background-color: #163B65;
+                      -fx-text-fill: white;"/>
+    </bottom>
+
+</BorderPane>

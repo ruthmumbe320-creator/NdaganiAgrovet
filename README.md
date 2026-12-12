@@ -2,7 +2,7 @@
 
 ## Project Description
 
-Ndagani Agrovet Management System is a Java desktop application designed to manage agrovet operations.
+Ndagani Agrovet Management System is a Java desktop application designed to manage agrovet sales, inventory and daily operations
 
 ## Technologies Used
 
